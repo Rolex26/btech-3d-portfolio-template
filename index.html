@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aarav Mehta — B.Tech CSE Portfolio | Systems, Full-Stack & Edge AI</title>
+    <meta
+      name="description"
+      content="Portfolio of Aarav Mehta, a B.Tech 2nd-Year Computer Science & Engineering student building resilient systems, interactive 3D web experiences, and edge AI telemetry tools."
+    />
+    <meta name="theme-color" content="#070B12" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B12'/%3E%3Cpolygon points='32,10 52,22 52,42 32,54 12,42 12,22' fill='none' stroke='%2322D3EE' stroke-width='3.5'/%3E%3Ccircle cx='32' cy='32' r='7' fill='%23F59E0B'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('btech-portfolio-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.classList.toggle('dark', theme === 'dark');
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) {
+            meta.setAttribute('content', theme === 'dark' ? '#070B12' : '#F4F7FB');
+          }
+        } catch (e) {
+          /* Ignore storage access errors in restricted contexts */
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
